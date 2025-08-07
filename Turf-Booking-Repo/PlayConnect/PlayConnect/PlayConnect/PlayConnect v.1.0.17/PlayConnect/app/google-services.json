@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "579445308287",
+    "project_id": "playconnect-50862",
+    "storage_bucket": "playconnect-50862.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579445308287:android:344dfe27ae6c431125f84a",
+        "android_client_info": {
+          "package_name": "com.example.playconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfFo3UfbWP87SyqxJRnSBl1UWpZ6wRLtk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

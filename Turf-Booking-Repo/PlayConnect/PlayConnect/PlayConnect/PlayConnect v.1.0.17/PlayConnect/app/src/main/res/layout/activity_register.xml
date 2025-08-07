@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegisterActivity"
+    android:background="@color/white"
+    tools:ignore="Overdraw">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        android:layout_margin="15dp"
+        android:background="@color/white">
+
+
+        <!-- Full Name and Text Field-->
+
+
+        <!-- Email Address and text Field -->
+
+        <TextView
+            android:id="@+id/textView_register_head"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="3dp"
+            android:text="Please enter your details to register to this app"
+            android:textAlignment="center"
+            android:textAppearance="@style/TextAppearance.AppCompat.Headline"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:id="@+id/textView_register_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_head"
+            android:layout_marginTop="12dp"
+            android:padding="6dp"
+            android:text="Full Name:*"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/editText_register_full_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_name"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="106dp"
+            android:background="@drawable/border"
+            android:hint="Full Name"
+            android:inputType="textPersonName"
+            android:padding="6dp"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText"
+            android:importantForAutofill="no" />
+
+        <!-- Date Of Birth -->
+
+        <TextView
+            android:id="@+id/textView_register_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/editText_register_full_name"
+            android:layout_marginTop="5dp"
+            android:padding="6dp"
+            android:text="Email Address:*"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/editText_register_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_email"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="177dp"
+            android:background="@drawable/border"
+            android:hint="abc@example.com"
+            android:inputType="textEmailAddress"
+            android:padding="6dp"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:id="@+id/textView_register_DOB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/editText_register_email"
+            android:layout_marginTop="11dp"
+            android:padding="6dp"
+            android:text="Date Of Birth:*"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <!-- Gender -->
+
+        <EditText
+            android:id="@+id/editText_register_dob"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_DOB"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="250dp"
+            android:background="@drawable/border"
+            android:hint="(DD/MM/YYYY)"
+            android:inputType="date"
+            android:padding="6dp"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText"
+            android:importantForAutofill="no" />
+
+        <!-- <TextView
+            android:id="@+id/textView_register_gender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/editText_register_dob"
+            android:layout_marginTop="11dp"
+            android:padding="6dp"
+            android:text="Gender:*"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_below="@id/textView_register_gender"
+            android:id="@+id/radio_group_register_gender"/>
+
+        <RadioButton
+            android:id="@+id/radio_female"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_gender"
+            android:layout_marginTop="-12dp"
+            android:text="Female"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+
+        <RadioButton
+            android:id="@+id/radio_male"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_gender"
+            android:layout_marginLeft="22dp"
+            android:layout_marginTop="-12dp"
+            android:layout_toRightOf="@id/radio_female"
+            android:text="Male"
+            android:textColor="@color/black"
+            android:textSize="16sp" /> -->
+
+
+        <TextView
+            android:id="@+id/textView_register_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/editText_register_dob"
+            android:layout_marginTop="4dp"
+            android:padding="6dp"
+            android:text="Phone Number:*"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/editText_register_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_phone"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="328dp"
+            android:background="@drawable/border"
+            android:hint="1234567890"
+            android:inputType="phone"
+            android:padding="6dp"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/textView_register_password"
+            android:layout_below="@id/editText_register_phone"
+            android:text="Password:*"
+            android:textColor="@color/black"
+            android:padding="6dp"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/editText_register_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_password"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="407dp"
+            android:background="@drawable/border"
+            android:hint="Min. 8 Characters"
+            android:inputType="textPassword"
+            android:padding="6dp"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:id="@+id/textView_register_confirm_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/editText_register_password"
+            android:layout_marginTop="9dp"
+            android:padding="6dp"
+            android:text="Confirm Password:*"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/editText_register_confirm_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textView_register_confirm_password"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="483dp"
+            android:background="@drawable/border"
+            android:hint="Min. 8 Characters"
+            android:inputType="textPassword"
+            android:padding="6dp"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText"
+            android:importantForAutofill="no" />
+
+        <Button
+            android:id="@+id/button_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="70dp"
+            android:layout_marginRight="70dp"
+            android:layout_below="@id/editText_register_confirm_password"
+            android:layout_marginTop="50dp"
+            android:text="Register"
+            android:backgroundTint="@color/black"
+            tools:ignore="HardcodedText" />
+        
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/progressbar"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:elevation="10dp"
+            android:visibility="gone"/>
+
+
+    </RelativeLayout>
+
+
+
+</ScrollView>

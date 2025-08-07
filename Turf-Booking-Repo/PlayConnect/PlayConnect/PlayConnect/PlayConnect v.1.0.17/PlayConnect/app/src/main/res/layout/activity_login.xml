@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginActivity">
+    
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        android:layout_margin="15dp"
+        android:background="@color/white">
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview_login_head"
+            android:layout_marginTop="30dp"
+            android:text="Enter your Credentials to Login"
+            android:textAlignment="center"
+            android:textAppearance="@style/TextAppearance.AppCompat.Headline"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview_login_email"
+            android:layout_marginTop="50dp"
+            android:padding="6dp"
+            android:layout_below="@id/textview_login_head"
+            android:text="E-mail Address*"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/edittext_login_email"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_below="@id/textview_login_email"
+            android:background="@drawable/border"
+            android:hint="abc@example.com"
+            android:inputType="textEmailAddress"
+            android:padding="6dp"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText,TextContrastCheck,VisualLintTextFieldSize"
+            android:autofillHints="" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/textview_login_pwd"
+            android:layout_marginTop="50dp"
+            android:padding="6dp"
+            android:layout_below="@id/textview_login_email"
+            android:text="Password*"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:id="@+id/imageview_show_hide_pwd"
+            android:layout_below="@id/textview_login_pwd"
+            tools:ignore="ContentDescription">
+
+        </ImageView>
+
+        <EditText
+            android:id="@+id/edittext_login_pwd"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_below="@id/textview_login_pwd"
+            android:layout_marginStart="30dp"
+            android:background="@drawable/border"
+            android:hint="Min. 8 Characters"
+            android:inputType="textPassword"
+            android:padding="6dp"
+            android:textColorHint="#757575"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText,TextContrastCheck,VisualLintTextFieldSize"
+            android:autofillHints="" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:id="@+id/button_login"
+            android:layout_below="@id/edittext_login_pwd"
+            android:layout_marginTop="50dp"
+            android:backgroundTint="@color/black"
+            android:layout_marginRight="70dp"
+            android:layout_marginLeft="70dp"
+            tools:ignore="HardcodedText,VisualLintButtonSize" />
+        
+        <ProgressBar
+            android:id="@+id/progressbar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/button_login"
+            android:indeterminateTint="@color/black"
+            android:layout_marginTop="50dp"
+            android:elevation="10dp"
+            android:visibility="gone"/>
+
+
+    </RelativeLayout>
+
+</ScrollView>
